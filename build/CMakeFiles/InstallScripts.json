@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/murylo/teste/optical_flow/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
