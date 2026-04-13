@@ -1,11 +1,15 @@
-YoloFlowTracker: \
+YoloFlowTrackerFastest: \
   /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o \
   /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o \
   /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o \
-  CMakeFiles/YoloFlowTracker.dir/optical_yolo.cpp.o \
+  CMakeFiles/YoloFlowTrackerFastest.dir/optical_fastestv2.cpp.o \
+  CMakeFiles/YoloFlowTrackerFastest.dir/yolo-fastestv2.cpp.o \
+  /home/murylo/teste/ncnn/build/install/lib/libncnn.a \
   /usr/lib/libopencv_highgui.so.4.13.0 \
   /usr/lib/libopencv_videoio.so.4.13.0 \
   /usr/lib/libopencv_video.so.4.13.0 \
+  /usr/lib/libgomp.so \
+  /usr/lib/libpthread.a \
   /usr/lib/libopencv_imgcodecs.so.4.13.0 \
   /usr/lib/libopencv_dnn.so.4.13.0 \
   /usr/lib/libopencv_calib3d.so.4.13.0 \
@@ -218,7 +222,6 @@ YoloFlowTracker: \
   /usr/lib/libdbus-1.so.3 \
   /usr/lib/libgraphite2.so.3 \
   /usr/lib/libicudata.so.78 \
-  /usr/lib/libgomp.so.1 \
   /usr/lib/libelf.so.1 \
   /usr/lib/libmpg123.so.0 \
   /usr/lib/libvorbisfile.so.3 \
@@ -241,7 +244,6 @@ YoloFlowTracker: \
   /usr/lib/libxcb-render.so.0 \
   /usr/lib/libpixman-1.so.0 \
   /usr/lib/libogg.so.0 \
-  /usr/lib/libmvec.so.1 \
   /usr/lib/libSPIRV-Tools-opt.so \
   /usr/lib/libSPIRV-Tools.so \
   /usr/lib/libXfixes.so.3 \
@@ -317,13 +319,21 @@ YoloFlowTracker: \
 
 /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o:
 
-CMakeFiles/YoloFlowTracker.dir/optical_yolo.cpp.o:
+CMakeFiles/YoloFlowTrackerFastest.dir/optical_fastestv2.cpp.o:
+
+CMakeFiles/YoloFlowTrackerFastest.dir/yolo-fastestv2.cpp.o:
+
+/home/murylo/teste/ncnn/build/install/lib/libncnn.a:
 
 /usr/lib/libopencv_highgui.so.4.13.0:
 
 /usr/lib/libopencv_videoio.so.4.13.0:
 
 /usr/lib/libopencv_video.so.4.13.0:
+
+/usr/lib/libgomp.so:
+
+/usr/lib/libpthread.a:
 
 /usr/lib/libopencv_imgcodecs.so.4.13.0:
 
@@ -749,8 +759,6 @@ CMakeFiles/YoloFlowTracker.dir/optical_yolo.cpp.o:
 
 /usr/lib/libicudata.so.78:
 
-/usr/lib/libgomp.so.1:
-
 /usr/lib/libelf.so.1:
 
 /usr/lib/libmpg123.so.0:
@@ -794,8 +802,6 @@ CMakeFiles/YoloFlowTracker.dir/optical_yolo.cpp.o:
 /usr/lib/libpixman-1.so.0:
 
 /usr/lib/libogg.so.0:
-
-/usr/lib/libmvec.so.1:
 
 /usr/lib/libSPIRV-Tools-opt.so:
 

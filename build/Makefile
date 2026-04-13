@@ -117,41 +117,65 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named YoloFlowTracker
+# Target rules for targets named YoloFlowTrackerFastest
 
 # Build rule for target.
-YoloFlowTracker: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 YoloFlowTracker
-.PHONY : YoloFlowTracker
+YoloFlowTrackerFastest: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 YoloFlowTrackerFastest
+.PHONY : YoloFlowTrackerFastest
 
 # fast build rule for target.
-YoloFlowTracker/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/YoloFlowTracker.dir/build.make CMakeFiles/YoloFlowTracker.dir/build
-.PHONY : YoloFlowTracker/fast
+YoloFlowTrackerFastest/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YoloFlowTrackerFastest.dir/build.make CMakeFiles/YoloFlowTrackerFastest.dir/build
+.PHONY : YoloFlowTrackerFastest/fast
 
-optical_yolo.o: optical_yolo.cpp.o
-.PHONY : optical_yolo.o
+optical_fastestv2.o: optical_fastestv2.cpp.o
+.PHONY : optical_fastestv2.o
 
 # target to build an object file
-optical_yolo.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/YoloFlowTracker.dir/build.make CMakeFiles/YoloFlowTracker.dir/optical_yolo.cpp.o
-.PHONY : optical_yolo.cpp.o
+optical_fastestv2.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YoloFlowTrackerFastest.dir/build.make CMakeFiles/YoloFlowTrackerFastest.dir/optical_fastestv2.cpp.o
+.PHONY : optical_fastestv2.cpp.o
 
-optical_yolo.i: optical_yolo.cpp.i
-.PHONY : optical_yolo.i
+optical_fastestv2.i: optical_fastestv2.cpp.i
+.PHONY : optical_fastestv2.i
 
 # target to preprocess a source file
-optical_yolo.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/YoloFlowTracker.dir/build.make CMakeFiles/YoloFlowTracker.dir/optical_yolo.cpp.i
-.PHONY : optical_yolo.cpp.i
+optical_fastestv2.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YoloFlowTrackerFastest.dir/build.make CMakeFiles/YoloFlowTrackerFastest.dir/optical_fastestv2.cpp.i
+.PHONY : optical_fastestv2.cpp.i
 
-optical_yolo.s: optical_yolo.cpp.s
-.PHONY : optical_yolo.s
+optical_fastestv2.s: optical_fastestv2.cpp.s
+.PHONY : optical_fastestv2.s
 
 # target to generate assembly for a file
-optical_yolo.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/YoloFlowTracker.dir/build.make CMakeFiles/YoloFlowTracker.dir/optical_yolo.cpp.s
-.PHONY : optical_yolo.cpp.s
+optical_fastestv2.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YoloFlowTrackerFastest.dir/build.make CMakeFiles/YoloFlowTrackerFastest.dir/optical_fastestv2.cpp.s
+.PHONY : optical_fastestv2.cpp.s
+
+yolo-fastestv2.o: yolo-fastestv2.cpp.o
+.PHONY : yolo-fastestv2.o
+
+# target to build an object file
+yolo-fastestv2.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YoloFlowTrackerFastest.dir/build.make CMakeFiles/YoloFlowTrackerFastest.dir/yolo-fastestv2.cpp.o
+.PHONY : yolo-fastestv2.cpp.o
+
+yolo-fastestv2.i: yolo-fastestv2.cpp.i
+.PHONY : yolo-fastestv2.i
+
+# target to preprocess a source file
+yolo-fastestv2.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YoloFlowTrackerFastest.dir/build.make CMakeFiles/YoloFlowTrackerFastest.dir/yolo-fastestv2.cpp.i
+.PHONY : yolo-fastestv2.cpp.i
+
+yolo-fastestv2.s: yolo-fastestv2.cpp.s
+.PHONY : yolo-fastestv2.s
+
+# target to generate assembly for a file
+yolo-fastestv2.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YoloFlowTrackerFastest.dir/build.make CMakeFiles/YoloFlowTrackerFastest.dir/yolo-fastestv2.cpp.s
+.PHONY : yolo-fastestv2.cpp.s
 
 # Help Target
 help:
@@ -161,10 +185,13 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
-	@echo "... YoloFlowTracker"
-	@echo "... optical_yolo.o"
-	@echo "... optical_yolo.i"
-	@echo "... optical_yolo.s"
+	@echo "... YoloFlowTrackerFastest"
+	@echo "... optical_fastestv2.o"
+	@echo "... optical_fastestv2.i"
+	@echo "... optical_fastestv2.s"
+	@echo "... yolo-fastestv2.o"
+	@echo "... yolo-fastestv2.i"
+	@echo "... yolo-fastestv2.s"
 .PHONY : help
 
 

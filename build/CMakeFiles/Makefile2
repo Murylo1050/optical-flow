@@ -63,11 +63,11 @@ CMAKE_BINARY_DIR = /home/murylo/teste/optical_flow/build
 # Directory level rules for the build root directory
 
 # The main recursive "all" target.
-all: CMakeFiles/YoloFlowTracker.dir/all
+all: CMakeFiles/YoloFlowTrackerFastest.dir/all
 .PHONY : all
 
 # The main recursive "codegen" target.
-codegen: CMakeFiles/YoloFlowTracker.dir/codegen
+codegen: CMakeFiles/YoloFlowTrackerFastest.dir/codegen
 .PHONY : codegen
 
 # The main recursive "preinstall" target.
@@ -75,40 +75,40 @@ preinstall:
 .PHONY : preinstall
 
 # The main recursive "clean" target.
-clean: CMakeFiles/YoloFlowTracker.dir/clean
+clean: CMakeFiles/YoloFlowTrackerFastest.dir/clean
 .PHONY : clean
 
 #=============================================================================
-# Target rules for target CMakeFiles/YoloFlowTracker.dir
+# Target rules for target CMakeFiles/YoloFlowTrackerFastest.dir
 
 # All Build rule for target.
-CMakeFiles/YoloFlowTracker.dir/all:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/YoloFlowTracker.dir/build.make CMakeFiles/YoloFlowTracker.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/YoloFlowTracker.dir/build.make CMakeFiles/YoloFlowTracker.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/murylo/teste/optical_flow/build/CMakeFiles --progress-num=1,2 "Built target YoloFlowTracker"
-.PHONY : CMakeFiles/YoloFlowTracker.dir/all
+CMakeFiles/YoloFlowTrackerFastest.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YoloFlowTrackerFastest.dir/build.make CMakeFiles/YoloFlowTrackerFastest.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YoloFlowTrackerFastest.dir/build.make CMakeFiles/YoloFlowTrackerFastest.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/murylo/teste/optical_flow/build/CMakeFiles --progress-num=1,2,3 "Built target YoloFlowTrackerFastest"
+.PHONY : CMakeFiles/YoloFlowTrackerFastest.dir/all
 
 # Build rule for subdir invocation for target.
-CMakeFiles/YoloFlowTracker.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/murylo/teste/optical_flow/build/CMakeFiles 2
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/YoloFlowTracker.dir/all
+CMakeFiles/YoloFlowTrackerFastest.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/murylo/teste/optical_flow/build/CMakeFiles 3
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/YoloFlowTrackerFastest.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/murylo/teste/optical_flow/build/CMakeFiles 0
-.PHONY : CMakeFiles/YoloFlowTracker.dir/rule
+.PHONY : CMakeFiles/YoloFlowTrackerFastest.dir/rule
 
 # Convenience name for target.
-YoloFlowTracker: CMakeFiles/YoloFlowTracker.dir/rule
-.PHONY : YoloFlowTracker
+YoloFlowTrackerFastest: CMakeFiles/YoloFlowTrackerFastest.dir/rule
+.PHONY : YoloFlowTrackerFastest
 
 # codegen rule for target.
-CMakeFiles/YoloFlowTracker.dir/codegen:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/YoloFlowTracker.dir/build.make CMakeFiles/YoloFlowTracker.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/murylo/teste/optical_flow/build/CMakeFiles --progress-num=1,2 "Finished codegen for target YoloFlowTracker"
-.PHONY : CMakeFiles/YoloFlowTracker.dir/codegen
+CMakeFiles/YoloFlowTrackerFastest.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YoloFlowTrackerFastest.dir/build.make CMakeFiles/YoloFlowTrackerFastest.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/murylo/teste/optical_flow/build/CMakeFiles --progress-num=1,2,3 "Finished codegen for target YoloFlowTrackerFastest"
+.PHONY : CMakeFiles/YoloFlowTrackerFastest.dir/codegen
 
 # clean rule for target.
-CMakeFiles/YoloFlowTracker.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/YoloFlowTracker.dir/build.make CMakeFiles/YoloFlowTracker.dir/clean
-.PHONY : CMakeFiles/YoloFlowTracker.dir/clean
+CMakeFiles/YoloFlowTrackerFastest.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/YoloFlowTrackerFastest.dir/build.make CMakeFiles/YoloFlowTrackerFastest.dir/clean
+.PHONY : CMakeFiles/YoloFlowTrackerFastest.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

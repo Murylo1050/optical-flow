@@ -8,8 +8,9 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/murylo/teste/optical_flow/optical_yolo.cpp" "CMakeFiles/YoloFlowTracker.dir/optical_yolo.cpp.o" "gcc" "CMakeFiles/YoloFlowTracker.dir/optical_yolo.cpp.o.d"
-  "" "YoloFlowTracker" "gcc" "CMakeFiles/YoloFlowTracker.dir/link.d"
+  "/home/murylo/teste/optical_flow/optical_fastestv2.cpp" "CMakeFiles/YoloFlowTrackerFastest.dir/optical_fastestv2.cpp.o" "gcc" "CMakeFiles/YoloFlowTrackerFastest.dir/optical_fastestv2.cpp.o.d"
+  "/home/murylo/teste/optical_flow/yolo-fastestv2.cpp" "CMakeFiles/YoloFlowTrackerFastest.dir/yolo-fastestv2.cpp.o" "gcc" "CMakeFiles/YoloFlowTrackerFastest.dir/yolo-fastestv2.cpp.o.d"
+  "" "YoloFlowTrackerFastest" "gcc" "CMakeFiles/YoloFlowTrackerFastest.dir/link.d"
   )
 
 # Targets to which this target links which contain Fortran sources.
